@@ -1,0 +1,14 @@
+# How much quantum data can a noisy error count save?
+
+**A fixed number of noisy counters can rescue a growing quantum memory from complete dephasing.** Every physical qubit suffers an independent fair phase flip. The receiver gets the damaged data and m real linear readings of the error word, each with independent Gaussian noise of standard deviation σ.
+
+- Start with [the main result](README.md) for scale and interpretation.
+- Use [the experiment and theorem](science/README.md) for precise assumptions.
+- [Why overlapping readout distributions prevent perfect recovery at the boundary](science/converse.md)
+- [How counts and X checks identify an error without reading the logical state](science/coding.md)
+- [An explicit one-qubit decoder and the noiseless parity boundary](science/resolution.md)
+- [Learning guide](learning/README.md) and [milestones](learning/milestones.md) connect the worked example to the proof.
+- [Sources](references/README.md) compare models and identify imported results.
+- [Verification](verification/README.md) lists deterministic checks. Use [the code](verification/check.py) to rerun them.
+
+The detector returns a single vector for the whole block. No additional error labels, postselection or preshared entanglement are supplied. The monitor can be chosen before the experiment. A detector with vanishing noise is a separate model.
